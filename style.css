@@ -1,0 +1,196 @@
+img:active {
+    transform: translateY(-10px);
+    transition: transform 0.2s;
+}
+h1, p {
+    margin-bottom: 0.5rem;
+}
+h1 + p, p + h1 {
+    margin-top: 0.5rem;
+}
+ul li a {
+    color: inherit;
+    text-decoration: none;
+}
+.index{
+
+    background-image: url(home/background-home-desktop.jpg);
+}
+
+.index2{
+
+    background-image: url(destination/background-destination-desktop.jpg);
+}
+
+.index3{
+
+    background-image: url(crew/background-crew-desktop.jpg);
+}
+
+.index4{
+
+    background-image: url(technology/background-technology-desktop.jpg);
+}
+
+.header{
+
+    display: flex;
+    justify-content: space-between;
+}
+
+ul{
+
+    display: flex;
+    gap: 1rem;
+    text-decoration: none;
+    list-style: none;
+   color: #fff;
+   /* border: 2rem solid rgba(255, 255, 255, 0.7); */
+   /* border-width: 1rem */
+   /* ...existing code... */
+};
+
+
+ul li a {
+  color: inherit;
+  text-decoration: none;
+   
+  
+}
+
+ul li a:hover {
+   
+  text-decoration: underline solid blue;
+ 
+}
+
+.header img {
+
+    width: 3rem;
+    height: 3rem;
+    margin-left: .5rem;
+    padding: 1rem 0;
+}
+
+.firstpage{
+
+    /* align-items: center; */
+    margin: auto;
+    color: #fff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    flex-direction: column;
+    padding: 0;
+
+}
+
+    
+
+
+h1{
+
+    
+    font-size: 7rem;
+}
+
+h1, p {
+  margin-bottom: 0.8rem;
+}
+
+h1 + p, p + h1 {
+  margin-top: 0.8rem;
+}
+
+h2{
+
+    color: #fff;
+    margin-left: 2rem;
+    padding-bottom: 2rem;
+}
+
+.secondpage{
+
+    display: flex;
+   color: #fff;
+    
+}
+
+.nav2{
+
+    margin-left: 20rem;
+    padding-bottom: 3rem;
+    
+}
+.second-page img:hover {
+  transform: scale(1.1);
+
+  
+}
+.second-page .left1 img:hover {
+  transform: translateY(-10px);
+  transition: transform 0.2s;
+}
+
+.F{
+
+    display: flex;
+}
+
+.hthird{
+
+    font-size: 4rem;
+}
+.thirdpage{
+
+    color: #fff;
+    padding: 2rem;
+  
+}
+
+.thirdpage div img:hover{
+transform: scale(2.2);
+
+}
+
+.h4{
+
+    margin-left: 5rem;
+}
+
+.forthpage{
+
+    color: #fff;
+    padding: 2rem;
+}
+
+
+
+/* أساسيات الريسبونسف */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto; /* عشان الصور والفيديوهات متطلعش برا الشاشة */
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* أمثلة على media queries */
+@media (max-width: 992px) {
+  body {
+    font-size: 16px; /* خط أصغر للتابلت */
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 14px; /* خط أصغر للموبايل */
+  }
+}
